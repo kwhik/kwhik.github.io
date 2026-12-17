@@ -23,6 +23,7 @@ There are a lot of useful characters in the extended [Unicode](https://home.unic
 | Double-Square-bracket (Left)  | 〚         | {% include unicoderef.html code="301A" %} |
 | Double-Square-bracket (Right) | 〛         | {% include unicoderef.html code="301B" %} |
 | Ellipsis / Ellipses           | …         | {% include unicoderef.html code="2026" %} |
+| For All           | ∀         | {% include unicoderef.html code="2200" %} |
 | Omega (Ohms)                  | Ω         | {% include unicoderef.html code="03A9" %} |
 | One-eighth (1/8)              | ⅛         | {% include unicoderef.html code="215B" %} | 
 | One-half (1/2)                | ½         | {% include unicoderef.html code="00BD" %} |
@@ -31,7 +32,7 @@ There are a lot of useful characters in the extended [Unicode](https://home.unic
 | Three-eighths (3/8)           | ⅜         | {% include unicoderef.html code="215C" %}                                                    | 
 | Three-quarters (3/4)          | ¾         | {% include unicoderef.html code="00BE" %}                                                    |
 
-Set-1 Summary: Δ ³ « » 〚 〛 … ⅛ ½ ¼ ² ⅜ ¾
+Set-1 Summary: Δ ³ « » 〚 〛 … ∀ ⅛ ½ ¼ ² ⅜ ¾
 
 ### [Set-2](#set-2)
 
@@ -84,6 +85,7 @@ Set-3 Summary: ₀ ₁ ₂ ₃ ₄ ₅ ₆ ₇ ₈ ₉ ₐ ₑ ₓ ₕ ₖ ₘ �
 | Circled 7       | ⑦         | [U+24666](https://www.compart.com/en/unicode/U+2466) |
 | Circled 8       | ⑧         | [U+2467](https://www.compart.com/en/unicode/U+2467)  |
 | Circled 9       | ⑨         | [U+2468](https://www.compart.com/en/unicode/U+2468)  |
+| Circled A       | ⓐ         | [U+24D0](https://www.compart.com/en/unicode/U+24D0)  |
 | Parenthesized 1 | ⑴         | [U+2474](https://www.compart.com/en/unicode/U+2474)  |
 | Parenthesized 2 | ⑵         | [U+2475](https://www.compart.com/en/unicode/U+2475)  |
 | Parenthesized 3 | ⑶         | [U+2476](https://www.compart.com/en/unicode/U+2476)  |
@@ -93,5 +95,6 @@ Set-3 Summary: ₀ ₁ ₂ ₃ ₄ ₅ ₆ ₇ ₈ ₉ ₐ ₑ ₓ ₕ ₖ ₘ �
 | Parenthesized 7 | ⑺         | [U+247A](https://www.compart.com/en/unicode/U+247A)  |
 | Parenthesized 8 | ⑻         | [U+247B](https://www.compart.com/en/unicode/U+247B)  |
 | Parenthesized 9 | ⑼         | [U+247C](https://www.compart.com/en/unicode/U+247C)  |
+| Parenthesized A           | ⒜         | {% include unicoderef.html code="249C" %} |
 
-Set-4 Summary:  ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⑴ ⑵ ⑶ ⑷ ⑸ ⑹ ⑺ ⑻ ⑼
+Set-4 Summary:  ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⓐ ⑴ ⑵ ⑶ ⑷ ⑸ ⑹ ⑺ ⑻ ⑼ ⒜
